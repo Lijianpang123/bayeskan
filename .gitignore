@@ -44,4 +44,4 @@ mlruns/
 *.wav
 *.flac
 *.mp3
-
+!sample_data/audio/*.wav

@@ -129,7 +129,7 @@ python scripts/train.py --config configs/chest_wall_subset.yaml
 ## Repository layout
 
 ```text
-bayes-kan-respiratory-triage/
+bayeskan/
 |-- configs/
 |-- scripts/
 |-- src/
