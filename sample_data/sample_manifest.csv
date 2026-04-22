@@ -1,0 +1,73 @@
+dataset,subject_id,recording_id,audio_path,label
+bundled_sample,H001,healthy_s001_r01,sample_data/audio/healthy_s001_r01.wav,Healthy
+bundled_sample,H002,healthy_s002_r01,sample_data/audio/healthy_s002_r01.wav,Healthy
+bundled_sample,H003,healthy_s003_r01,sample_data/audio/healthy_s003_r01.wav,Healthy
+bundled_sample,H004,healthy_s004_r01,sample_data/audio/healthy_s004_r01.wav,Healthy
+bundled_sample,H005,healthy_s005_r01,sample_data/audio/healthy_s005_r01.wav,Healthy
+bundled_sample,H006,healthy_s006_r01,sample_data/audio/healthy_s006_r01.wav,Healthy
+bundled_sample,H007,healthy_s007_r01,sample_data/audio/healthy_s007_r01.wav,Healthy
+bundled_sample,H008,healthy_s008_r01,sample_data/audio/healthy_s008_r01.wav,Healthy
+bundled_sample,H009,healthy_s009_r01,sample_data/audio/healthy_s009_r01.wav,Healthy
+bundled_sample,H010,healthy_s010_r01,sample_data/audio/healthy_s010_r01.wav,Healthy
+bundled_sample,H011,healthy_s011_r01,sample_data/audio/healthy_s011_r01.wav,Healthy
+bundled_sample,H012,healthy_s012_r01,sample_data/audio/healthy_s012_r01.wav,Healthy
+bundled_sample,H013,healthy_s013_r01,sample_data/audio/healthy_s013_r01.wav,Healthy
+bundled_sample,H014,healthy_s014_r01,sample_data/audio/healthy_s014_r01.wav,Healthy
+bundled_sample,H015,healthy_s015_r01,sample_data/audio/healthy_s015_r01.wav,Healthy
+bundled_sample,H016,healthy_s016_r01,sample_data/audio/healthy_s016_r01.wav,Healthy
+bundled_sample,H017,healthy_s017_r01,sample_data/audio/healthy_s017_r01.wav,Healthy
+bundled_sample,H018,healthy_s018_r01,sample_data/audio/healthy_s018_r01.wav,Healthy
+bundled_sample,H019,healthy_s019_r01,sample_data/audio/healthy_s019_r01.wav,Healthy
+bundled_sample,H020,healthy_s020_r01,sample_data/audio/healthy_s020_r01.wav,Healthy
+bundled_sample,H021,healthy_s021_r01,sample_data/audio/healthy_s021_r01.wav,Healthy
+bundled_sample,H022,healthy_s022_r01,sample_data/audio/healthy_s022_r01.wav,Healthy
+bundled_sample,H023,healthy_s023_r01,sample_data/audio/healthy_s023_r01.wav,Healthy
+bundled_sample,H024,healthy_s024_r01,sample_data/audio/healthy_s024_r01.wav,Healthy
+bundled_sample,C101,copd_s101_r01,sample_data/audio/copd_s101_r01.wav,COPD
+bundled_sample,C102,copd_s102_r01,sample_data/audio/copd_s102_r01.wav,COPD
+bundled_sample,C103,copd_s103_r01,sample_data/audio/copd_s103_r01.wav,COPD
+bundled_sample,C104,copd_s104_r01,sample_data/audio/copd_s104_r01.wav,COPD
+bundled_sample,C105,copd_s105_r01,sample_data/audio/copd_s105_r01.wav,COPD
+bundled_sample,C106,copd_s106_r01,sample_data/audio/copd_s106_r01.wav,COPD
+bundled_sample,C107,copd_s107_r01,sample_data/audio/copd_s107_r01.wav,COPD
+bundled_sample,C108,copd_s108_r01,sample_data/audio/copd_s108_r01.wav,COPD
+bundled_sample,C109,copd_s109_r01,sample_data/audio/copd_s109_r01.wav,COPD
+bundled_sample,C110,copd_s110_r01,sample_data/audio/copd_s110_r01.wav,COPD
+bundled_sample,C111,copd_s111_r01,sample_data/audio/copd_s111_r01.wav,COPD
+bundled_sample,C112,copd_s112_r01,sample_data/audio/copd_s112_r01.wav,COPD
+bundled_sample,C113,copd_s113_r01,sample_data/audio/copd_s113_r01.wav,COPD
+bundled_sample,C114,copd_s114_r01,sample_data/audio/copd_s114_r01.wav,COPD
+bundled_sample,C115,copd_s115_r01,sample_data/audio/copd_s115_r01.wav,COPD
+bundled_sample,C116,copd_s116_r01,sample_data/audio/copd_s116_r01.wav,COPD
+bundled_sample,C117,copd_s117_r01,sample_data/audio/copd_s117_r01.wav,COPD
+bundled_sample,C118,copd_s118_r01,sample_data/audio/copd_s118_r01.wav,COPD
+bundled_sample,C119,copd_s119_r01,sample_data/audio/copd_s119_r01.wav,COPD
+bundled_sample,C120,copd_s120_r01,sample_data/audio/copd_s120_r01.wav,COPD
+bundled_sample,C121,copd_s121_r01,sample_data/audio/copd_s121_r01.wav,COPD
+bundled_sample,C122,copd_s122_r01,sample_data/audio/copd_s122_r01.wav,COPD
+bundled_sample,C123,copd_s123_r01,sample_data/audio/copd_s123_r01.wav,COPD
+bundled_sample,C124,copd_s124_r01,sample_data/audio/copd_s124_r01.wav,COPD
+bundled_sample,O201,other_s201_r01,sample_data/audio/other_s201_r01.wav,Other abnormal respiratory disease
+bundled_sample,O202,other_s202_r01,sample_data/audio/other_s202_r01.wav,Other abnormal respiratory disease
+bundled_sample,O203,other_s203_r01,sample_data/audio/other_s203_r01.wav,Other abnormal respiratory disease
+bundled_sample,O204,other_s204_r01,sample_data/audio/other_s204_r01.wav,Other abnormal respiratory disease
+bundled_sample,O205,other_s205_r01,sample_data/audio/other_s205_r01.wav,Other abnormal respiratory disease
+bundled_sample,O206,other_s206_r01,sample_data/audio/other_s206_r01.wav,Other abnormal respiratory disease
+bundled_sample,O207,other_s207_r01,sample_data/audio/other_s207_r01.wav,Other abnormal respiratory disease
+bundled_sample,O208,other_s208_r01,sample_data/audio/other_s208_r01.wav,Other abnormal respiratory disease
+bundled_sample,O209,other_s209_r01,sample_data/audio/other_s209_r01.wav,Other abnormal respiratory disease
+bundled_sample,O210,other_s210_r01,sample_data/audio/other_s210_r01.wav,Other abnormal respiratory disease
+bundled_sample,O211,other_s211_r01,sample_data/audio/other_s211_r01.wav,Other abnormal respiratory disease
+bundled_sample,O212,other_s212_r01,sample_data/audio/other_s212_r01.wav,Other abnormal respiratory disease
+bundled_sample,O213,other_s213_r01,sample_data/audio/other_s213_r01.wav,Other abnormal respiratory disease
+bundled_sample,O214,other_s214_r01,sample_data/audio/other_s214_r01.wav,Other abnormal respiratory disease
+bundled_sample,O215,other_s215_r01,sample_data/audio/other_s215_r01.wav,Other abnormal respiratory disease
+bundled_sample,O216,other_s216_r01,sample_data/audio/other_s216_r01.wav,Other abnormal respiratory disease
+bundled_sample,O217,other_s217_r01,sample_data/audio/other_s217_r01.wav,Other abnormal respiratory disease
+bundled_sample,O218,other_s218_r01,sample_data/audio/other_s218_r01.wav,Other abnormal respiratory disease
+bundled_sample,O219,other_s219_r01,sample_data/audio/other_s219_r01.wav,Other abnormal respiratory disease
+bundled_sample,O220,other_s220_r01,sample_data/audio/other_s220_r01.wav,Other abnormal respiratory disease
+bundled_sample,O221,other_s221_r01,sample_data/audio/other_s221_r01.wav,Other abnormal respiratory disease
+bundled_sample,O222,other_s222_r01,sample_data/audio/other_s222_r01.wav,Other abnormal respiratory disease
+bundled_sample,O223,other_s223_r01,sample_data/audio/other_s223_r01.wav,Other abnormal respiratory disease
+bundled_sample,O224,other_s224_r01,sample_data/audio/other_s224_r01.wav,Other abnormal respiratory disease

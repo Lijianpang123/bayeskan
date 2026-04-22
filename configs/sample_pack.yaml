@@ -1,0 +1,54 @@
+project:
+  seed: 2026
+  experiment_name: sample_pack_bayes_kan
+
+data:
+  manifest_path: sample_data/sample_manifest.csv
+  dataset_names: ["bundled_sample"]
+  sample_rate: 8000
+  segment_seconds: 5.0
+  segment_overlap: 0.5
+  bandpass_low_hz: 50.0
+  bandpass_high_hz: 2000.0
+  min_duration_seconds: 1.0
+
+release:
+  mode: sample
+  subset_subjects_per_class: 24
+  subset_dataset: bundled_sample
+  subset_val_subjects_per_class: 6
+  subset_test_subjects_per_class: 6
+
+features:
+  n_fft: 512
+  win_length: 200
+  hop_length: 80
+  n_mels: 128
+  n_mfcc: 40
+  n_chroma: 12
+  target_frames: 500
+
+model:
+  encoder_channels: [32, 64, 128]
+  branch_embedding_dim: 128
+  encoder_dropout: 0.20
+  fused_dim: 384
+  kan_hidden_dim: 128
+  num_classes: 3
+  spline_grid_size: 8
+  spline_order: 3
+
+training:
+  batch_size: 8
+  max_epochs: 24
+  learning_rate: 0.0007
+  weight_decay: 0.0001
+  gradient_clip_norm: 5.0
+  early_stopping_patience: 8
+  lr_scheduler_patience: 4
+  lr_scheduler_factor: 0.5
+  min_learning_rate: 0.000001
+  kl_beta_start: 0.0
+  kl_beta_end: 0.10
+  kl_warmup_epochs: 12
+  mc_samples: 8

@@ -1,0 +1,7 @@
+dataset,subject_id,recording_id,audio_path,label
+chest_wall,S001,S001_R01,sample_data/audio/S001_R01.wav,Healthy
+chest_wall,S001,S001_R02,sample_data/audio/S001_R02.wav,Healthy
+chest_wall,S021,S021_R01,sample_data/audio/S021_R01.wav,COPD
+chest_wall,S021,S021_R02,sample_data/audio/S021_R02.wav,COPD
+chest_wall,S041,S041_R01,sample_data/audio/S041_R01.wav,Other abnormal respiratory disease
+chest_wall,S041,S041_R02,sample_data/audio/S041_R02.wav,Other abnormal respiratory disease

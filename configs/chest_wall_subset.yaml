@@ -1,0 +1,54 @@
+project:
+  seed: 2026
+  experiment_name: chest_wall_subset_bayes_kan
+
+data:
+  manifest_path: manifests/chest_wall_subset.csv
+  dataset_names: ["chest_wall"]
+  sample_rate: 8000
+  segment_seconds: 5.0
+  segment_overlap: 0.5
+  bandpass_low_hz: 50.0
+  bandpass_high_hz: 2000.0
+  min_duration_seconds: 1.0
+
+release:
+  mode: sample
+  subset_subjects_per_class: 4
+  subset_dataset: chest_wall
+  subset_val_subjects_per_class: 1
+  subset_test_subjects_per_class: 1
+
+features:
+  n_fft: 512
+  win_length: 200
+  hop_length: 80
+  n_mels: 128
+  n_mfcc: 40
+  n_chroma: 12
+  target_frames: 500
+
+model:
+  encoder_channels: [32, 64, 128]
+  branch_embedding_dim: 128
+  encoder_dropout: 0.20
+  fused_dim: 384
+  kan_hidden_dim: 128
+  num_classes: 3
+  spline_grid_size: 8
+  spline_order: 3
+
+training:
+  batch_size: 16
+  max_epochs: 20
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  gradient_clip_norm: 5.0
+  early_stopping_patience: 5
+  lr_scheduler_patience: 3
+  lr_scheduler_factor: 0.5
+  min_learning_rate: 0.000001
+  kl_beta_start: 0.01
+  kl_beta_end: 1.00
+  kl_warmup_epochs: 10
+  mc_samples: 10

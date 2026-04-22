@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+
+# Editors
+.idea/
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Data and outputs
+data/
+artifacts/
+outputs/
+checkpoints/
+logs/
+wandb/
+mlruns/
+
+# Large binary assets
+*.pt
+*.pth
+*.ckpt
+*.joblib
+*.npy
+*.npz
+*.wav
+*.flac
+*.mp3
+
